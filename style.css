@@ -1,0 +1,9 @@
+#loader {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border-width: 10px;
+  border-style: solid;
+  border-color: skyblue blue skyblue blue;
+  opacity: 0;
+}
